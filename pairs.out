@@ -1,0 +1,11 @@
+PASS k,q 1 1 m 7
+PASS k,q 1 2 m 9
+PASS k,q 1 3 m 11
+PASS k,q 2 1 m 9
+PASS k,q 2 2 m 11
+PASS k,q 2 3 m 13
+PASS k,q 3 1 m 11
+PASS k,q 3 2 m 13
+PASS k,q 3 3 m 15
+REJECT as expected include cut vote
+REJECT as expected increase BD sum

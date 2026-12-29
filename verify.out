@@ -1,0 +1,3 @@
+tested [2, 45, 20, 8, 6, 20, 24, 32] total 157
+left   [1, 10, 5, 3, 3, 2, 2, 0] last exclusion pass 32
+PASS at 113/50

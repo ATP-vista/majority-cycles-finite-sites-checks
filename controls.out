@@ -1,0 +1,7 @@
+quartic, three votes, scale and first exclusion OK
+3489: 10 enter, 5 unchanged, 20 rejected, 5 leave
+H at 9/4 = 825552
+the two tables agree at all used positions
+REJECT as expected symmetry
+REJECT as expected row triangle
+REJECT as expected under -O, exit 1, 36 branches remain at 9/4

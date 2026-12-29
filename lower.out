@@ -1,0 +1,30 @@
+h=2 counts only 129 65
+h N s comparisons(-,0,+) strict factor 3 327 164 [66, 318, 30] 2.10839942
+h N s comparisons(-,0,+) strict factor 4 663 332 [126, 792, 117] 2.13220061
+h N s comparisons(-,0,+) strict factor 5 1173 587 [204, 1584, 288] 2.14410120
+h N s comparisons(-,0,+) strict factor 7 2859 1430 [414, 4446, 990] 2.15600180
+universal test h=9 cut=5 tight unordered row pairs 1011
+required comparisons by local target [bad,equal,strict]
+0 [0, 33, 0]
+1 [0, 87, 0]
+2 [0, 87, 0]
+3 [0, 84, 0]
+4 [0, 3, 84]
+5 [0, 84, 0]
+6 [0, 3, 84]
+7 [0, 84, 0]
+8 [0, 3, 84]
+9 [0, 84, 0]
+10 [87, 0, 0]
+11 [0, 84, 0]
+12 [0, 87, 0]
+13 [0, 84, 0]
+14 [0, 87, 0]
+15 [0, 84, 0]
+16 [0, 87, 0]
+17 [0, 84, 0]
+18 [0, 87, 0]
+h N s comparisons(-,0,+) strict factor 9 5673 2837 [696, 9552, 2352] 2.16195210
+h N s comparisons(-,0,+) strict factor 12 12639 6320 [1254, 22836, 6105] 2.16682052
+h N s comparisons(-,0,+) strict factor 16 28563 14282 [2250, 54450, 15435] 2.17028252
+PASS, including rejecting detour corruption and unmasked cut failures
